@@ -1,4 +1,12 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Keyscape
+
+## Search and social sharing
+
+The canonical origin is `https://keyscape.nitishmahawar.dev/`. To change
+it, update `app/site.ts` and rebuild. After deployment, check the origin
+in the page metadata, `/robots.txt` and `/sitemap.xml`.
+
+Development and Vercel preview builds emit `noindex` and an empty sitemap.
 
 ## Getting Started
 
